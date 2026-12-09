@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp-telegram-ai-order-bot",
+  "version": "1.0.0",
+  "description": "TypeScript WhatsApp Cloud API & Telegram Bot Webhook Engine: HMAC Signature Guard, Intent Router, OTP Verification & Order Notification Pipeline",
+  "type": "module",
+  "main": "dist/bot-engine.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/bot.test.ts"
+  },
+  "keywords": ["whatsapp", "telegram", "bot", "ai-agent", "order-bot", "otp", "automation", "webhook", "typescript", "nodejs"],
+  "author": "Mehmet Hilmi Özkan <https://mehmethilmiozkan.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": { "node": ">=20.0.0" }
+}
