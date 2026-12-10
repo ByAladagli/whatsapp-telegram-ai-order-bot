@@ -21,3 +21,8 @@ npm run typecheck
 npm test
 ```
 
+---
+
+## WhatsApp sipariş botu yaptırmak isteyenler için
+
+Müşterinin WhatsApp’tan sipariş veya teklif talebi göndermesi ve ekibin Telegram’dan bildirim alması için kullanılan yazılımın altyapısı. Bir WhatsApp işletme hesabı veya onaylı mesaj şablonu sağlamaz. [WhatsApp sipariş ve işletme otomasyonu](https://mehmethilmiozkan.com/tr/hizmetler/otomasyon-sistemleri).
